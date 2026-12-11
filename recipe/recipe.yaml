@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyotp
-  version: "2.12.4"
+  version: "2.12.5"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 3ec3b8eca50dbd6d62318f12449ea27fb289c6f38dc4b9f69e2eaaee17b7e215
+  sha256: 523736bbde58bfed2dc08876dbd58fceca051bf8f48ca553063b73f033cda54c
 
 build:
   number: 0
